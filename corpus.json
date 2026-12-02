@@ -1,0 +1,21 @@
+{
+ "corpus": "ar/buenos-aires/chivilcoy/acts",
+ "path": "argentina/buenos-aires/chivilcoy/acts",
+ "acts": 209,
+ "future_branch": "futuro",
+ "publisher": "Boletín Oficial Municipal de Chivilcoy (SIBOM)",
+ "name": "Chivilcoy",
+ "code": "AR-B-CHIVILCOY",
+ "language": "es",
+ "coverage": "209 acts, 209 dated versions from 2020-12-03 to 2026-10-23; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2020-12-03",
+ "record_to": "2026-11-01",
+ "checked_on": "2026-11-01",
+ "record_note": "Publisher: Boletín Oficial Municipal de Chivilcoy (SIBOM).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
